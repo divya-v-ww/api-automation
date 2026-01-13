@@ -1,0 +1,1 @@
+{"uuid":"d9806a48-d45c-423c-bbd6-cff8ba23882f","name":"Default suite","children":["03aae81d-544c-4752-9c2d-d31d956554e5"],"befores":[{"name":"setupAllureEnvironment","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767952465707,"stop":1767952465719}],"afters":[],"start":1767952465670,"stop":1767952467040}

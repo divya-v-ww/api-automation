@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-11T23:00:49 IST" name="Default suite" finished-at="2026-01-11T23:00:56 IST" duration-ms="7171">
+    <groups>
+    </groups>
+    <test started-at="2026-01-11T23:00:49 IST" name="Default test" finished-at="2026-01-11T23:00:56 IST" duration-ms="7171">
+      <class name="apiautomation.apitest.apitestusers">
+        <test-method is-config="true" signature="setupAllureEnvironment()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:49 IST" name="setupAllureEnvironment" finished-at="2026-01-11T23:00:49 IST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupAllureEnvironment -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:49 IST" name="setup" finished-at="2026-01-11T23:00:49 IST" duration-ms="606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="deleteUser()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:49 IST" name="deleteUser" description="Delete user using DELETE /users/1" finished-at="2026-01-11T23:00:53 IST" duration-ms="3253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:53 IST" name="setup" finished-at="2026-01-11T23:00:53 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getUser()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:53 IST" name="getUser" description="Get user using GET /users/1" finished-at="2026-01-11T23:00:54 IST" duration-ms="1145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:54 IST" name="setup" finished-at="2026-01-11T23:00:54 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="postUser(java.lang.String,java.lang.String)[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:54 IST" name="postUser" description="Create user using POST /users with DataProvider" data-provider="userData" finished-at="2026-01-11T23:00:54 IST" duration-ms="375" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Smith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[QA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:54 IST" name="setup" finished-at="2026-01-11T23:00:54 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="postUser(java.lang.String,java.lang.String)[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:54 IST" name="postUser" description="Create user using POST /users with DataProvider" data-provider="userData" finished-at="2026-01-11T23:00:55 IST" duration-ms="334" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sam]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Automation]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:55 IST" name="setup" finished-at="2026-01-11T23:00:55 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="putUser(java.lang.String,java.lang.String)[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:55 IST" name="putUser" description="Update user using PUT /users/1 with DataProvider" data-provider="userData" finished-at="2026-01-11T23:00:55 IST" duration-ms="819" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Smith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[QA]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- putUser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:55 IST" name="setup" finished-at="2026-01-11T23:00:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="putUser(java.lang.String,java.lang.String)[pri:0, instance:apiautomation.apitest.apitestusers@dc7df28]" started-at="2026-01-11T23:00:56 IST" name="putUser" description="Update user using PUT /users/1 with DataProvider" data-provider="userData" finished-at="2026-01-11T23:00:56 IST" duration-ms="340" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sam]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Automation]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- putUser -->
+      </class> <!-- apiautomation.apitest.apitestusers -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
